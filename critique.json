@@ -1,0 +1,26 @@
+{
+  "kind": "critique-panel",
+  "score": 4,
+  "axes": {
+    "clarity": {
+      "score": 4,
+      "notes": "五段结构清晰，招聘方可以快速识别身份、项目与能力。"
+    },
+    "hierarchy": {
+      "score": 4,
+      "notes": "以大字号标题、细线分区和项目编号建立稳定阅读节奏。"
+    },
+    "typography": {
+      "score": 4,
+      "notes": "排版克制，桌面端标题比例明确，正文密度适中。"
+    },
+    "motion": {
+      "score": 5,
+      "notes": "已移除装饰性动画，仅保留必要的悬停与反馈。"
+    },
+    "brand": {
+      "score": 4,
+      "notes": "暗色编辑式骨架避免了常见 AI 科技模板视觉。"
+    }
+  }
+}
